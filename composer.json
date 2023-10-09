@@ -11,6 +11,6 @@
     "source": "http://cgit.drupalcode.org/monolog_gelf"
   },
   "require": {
-    "graylog2/gelf-php": "^1.2"
+    "graylog2/gelf-php": "^2.0"
   }
 }
